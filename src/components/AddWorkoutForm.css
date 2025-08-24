@@ -1,0 +1,104 @@
+.add-workout-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #f0f4f8;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.form-header {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.form-error {
+  color: #dc2626;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.form-success {
+  color: #16a34a;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.workout-form .form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.workout-form label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.workout-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.workout-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+.input-error {
+  border-color: #dc2626 !important;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 3px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 500px) {
+  .add-workout-container {
+    padding: 20px;
+  }
+}
+.back-home-btn {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 10px 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-home-btn:hover {
+  background-color: #1e40af;
+}

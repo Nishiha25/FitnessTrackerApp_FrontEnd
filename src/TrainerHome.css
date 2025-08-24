@@ -1,0 +1,88 @@
+
+.trainer-home {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom right, #e0f2ff, #99ccff);
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+.trainer-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a1931;
+  padding: 15px 40px;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.trainer-navbar h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.trainer-navbar .logout-btn {
+  background: #dc2626;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.trainer-navbar .logout-btn:hover {
+  background: #b91c1c;
+}
+
+.trainer-header {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.trainer-header h2 {
+  font-size: 2rem;
+  color: #0a1931;
+  margin-bottom: 10px;
+}
+
+.trainer-header p {
+  font-size: 1.1rem;
+  color: #374151;
+}
+
+.trainer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin: 50px auto;
+  width: 85%;
+  max-width: 1200px;
+}
+
+.trainer-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.trainer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.trainer-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #16a34a;
+}
+
+.trainer-card p {
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
